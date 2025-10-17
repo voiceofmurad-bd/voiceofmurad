@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voice of Murad — ভয়েস অফ মুরাদ</title>
+  <meta name="description" content="Voice of Murad: ব্যক্তিগত ব্লগ, গল্প, পডকাস্ট ও চিন্তার কণ্ঠ।">
+  <meta name="author" content="Murad">
+  <!-- Open Graph / Social preview -->
+  <meta property="og:title" content="Voice of Murad">
+  <meta property="og:description" content="Voice of Murad: ব্যক্তিগত ব্লগ, গল্প, পডকাস্ট ও চিন্তার কণ্ঠ।">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og-image.png">
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="/favicon.ico">
+  <!-- Basic styling (responsive, clean) -->
+  <style>
+    :root{--accent:#0f6;--bg:#0f1724;--card:#0b1220;--muted:#9aa6b2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Noto Sans Bengali', sans-serif;background:#f6fafc;color:#0b1320;line-height:1.5}
+    header{background:linear-gradient(90deg,#0b1220 0%, #0f1724 100%);color:white;padding:18px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#7dd3fc,#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04293a}
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.9);text-decoration:none;margin-left:16px;font-weight:600}
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding:40px 0}
+    .hero .left{flex:1;min-width:260px}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{color:rgba(255,255,255,0.85);margin-top:10px}
+    .cta{margin-top:16px}
+    .btn{background:var(--accent);border:none;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    .card{background:white;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(11,17,24,0.06)}
+    .card h3{margin:0 0 6px 0}
+    .muted{color:var(--muted);font-size:14px}
+
+    footer{margin-top:40px;padding:24px 0;color:#374151}
+
+    @media(max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:600px){
+      nav{display:none}
+      .grid{grid-template-columns:1fr}
+      .hero{padding:24px 0}
+      .hero h1{font-size:22px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">VM</div>
+        <div>
+          <div style="font-weight:800">Voice of Murad</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.8)">ভয়েস অফ মুরাদ — গল্প, ব্লগ, পডকাস্ট</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">হোম</a>
+        <a href="#posts">ব্লগ</a>
+        <a href="#podcast">পডকাস্ট</a>
+        <a href="#about">আমার সম্পর্কে</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="left">
+        <h1>শব্দগুলো দিয়ে তৈরি করা গল্প — Voice of Murad</h1>
+        <p>ব্যক্তিগত চিন্তা, ছোটগল্প, ভ্রমণকাহিনী এবং অডিও পডকাস্ট। প্রতিটি পোস্টে আপনার সঙ্গে সরাসরি কথা বলার চেষ্টা থাকবে।</p>
+        <div class="cta">
+          <a href="#posts"><button class="btn">সর্বশেষ পোস্ট দেখুন</button></a>
+        </div>
+      </div>
+      <div style="flex:0.9;min-width:260px">
+        <div class="card">
+          <h3>রেকমেন্ডেড — শেষের গল্প</h3>
+          <p class="muted">একটি সংক্ষিপ্ত বিবরণ এখানে থাকবে—এক কানে লেগে থাকা গল্পের এক খণ্ড।</p>
+          <div style="margin-top:12px"><a href="#">আরও পড়ুন →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="posts">
+      <h2>সাম্প্রতিক পোস্ট</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>গল্প: অন্ধকারে আলোর সন্ধান</h3>
+          <p class="muted">মার্চ ১২, ২০২৫ — ৪ মিনিট পড়া</p>
+          <p>কিছু ইনট্রো টেক্সট এখানে — পোস্টের সারাংশ যা পাঠককে টেনে আনবে।</p>
+        </article>
+        <article class="card">
+          <h3>পোস্ট: ঢাকা রেইন্স</h3>
+          <p class="muted">ফেব্রুয়ারি ২, ২০২৫ — ৩ মিনিট</p>
+          <p>সংক্ষিপ্ত বর্ণনা — একটি ব্যক্তিগত পর্যবেক্ষণ।</p>
+        </article>
+        <article class="card">
+          <h3>নোট: লেখালেখির টিপস</h3>
+          <p class="muted">জানুয়ারি ১০, ২০২৫ — ২ মিনিট</p>
+          <p>লিখতে গেলে কি কি জানা দরকার — দ্রুত টিপস।</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="podcast" style="margin-top:28px">
+      <h2>পডকাস্ট</h2>
+      <div class="card">
+        <h3>ভয়েস অফ মুরাদ — এপিসোড ১</h3>
+        <p class="muted">অভিবাদন: অডিও স্নিপেট</p>
+        <!-- Replace the src below with your real audio file or embed link (SoundCloud, Anchor, Spotify embed) -->
+        <audio controls style="width:100%">
+          <source src="/assets/sample-audio.mp3" type="audio/mpeg">
+          আপনার ব্রাউজার অডিও প্লে করতে পারছে না।
+        </audio>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2>আমার সম্পর্কে</h2>
+      <div class="card">
+        <p>আমি মুরাদ — গল্পবাজ, কান থেকে কণ্ঠ, শহরভাষা নিয়ে কাজ করি। এই সাইটটিতে আমি নিয়মিত গল্প, ভাবনা ও পডকাস্ট শেয়ার করব।</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>যোগাযোগ</h2>
+      <div class="card">
+        <p>ইমেইল: <a href="mailto:you@yourdomain.com">you@yourdomain.com</a></p>
+        <p>সোশ্যাল: <a href="#">Facebook</a> • <a href="#">Instagram</a> • <a href="#">YouTube</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="muted">© ২০২৫ Voice of Murad — All rights reserved.</div>
+    </footer>
+  </main>
+
+  <!-- Small JS to smooth-scroll nav links -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href');
+        if(id === '#') return;
+        const el = document.querySelector(id);
+        if(!el) return;
+        el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
